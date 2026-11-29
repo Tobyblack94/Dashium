@@ -1,0 +1,36 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "claude.dashium",
+	"name": "Dashium",
+	"version": "v0.1.0-alpha",
+	"developer": "Claude",
+	"description": "Performance mod for integrated GPUs (early stage)",
+	"tags": [
+		"performance",
+		"utility"
+	],
+	"settings": {
+		"enabled": {
+			"name": "Dashium enabled",
+			"type": "bool",
+			"default": true
+		},
+		"show_overlay": {
+			"name": "Show performance overlay",
+			"type": "bool",
+			"default": true,
+			"description": "Shows FPS, 1% low and batch counts in the top-left corner while playing."
+		},
+		"max_particles_per_system": {
+			"name": "Max particles per system",
+			"type": "int",
+			"default": 0,
+			"min": 0,
+			"max": 2000,
+			"description": "Caps how many particles each particle system can have alive at once. 0 = no cap. Lower values cost less fill rate on iGPUs but change how effects look."
+		}
+	}
+}
